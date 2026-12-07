@@ -1,0 +1,6 @@
+{
+  "name": "Healthy Eating",
+  "description": "Discover the best healthy restaurants, farm-to-table dining, wholesome meal delivery, and curated organic cafes in your city.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
